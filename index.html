@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>دعوة زفاف معاذ وطيبة</title>
+
+    <!-- Google Fonts: Amiri, Aref Ruqaa & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        crimsonRoyal: '#4A081C',
+                        burgundyDeep: '#2D0410',
+                        roseVelvet: '#7A1130',
+                        roseVibrant: '#C93B5B',
+                        roseBlush: '#F4A6B8',
+                        blushSilk: '#FFF5F7',
+                        blushWarm: '#FCE8ED',
+                        goldPrimary: '#C59B4B',
+                        goldLight: '#F3D58D',
+                        goldDeep: '#8E6822',
+                        charcoalInk: '#2B161C'
+                    },
+                    fontFamily: {
+                        amiri: ['Amiri', 'serif'],
+                        ruqaa: ['"Aref Ruqaa"', 'serif'],
+                        tajawal: ['Tajawal', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* Prevent scrolling while the royal gate is closed */
+        body.gate-locked {
+            overflow: hidden;
+            height: 100vh;
+            touch-action: manipulation;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Ornate Arabesque & Floral Background Pattern */
+        .arabesque-bg {
+            background-color: #FFF7F9;
+            background-image:
+                radial-gradient(circle at 50% 0%, rgba(244, 166, 184, 0.25) 0%, transparent 55%),
+                radial-gradient(circle at 15% 40%, rgba(197, 155, 75, 0.08) 0%, transparent 45%),
+                radial-gradient(circle at 85% 75%, rgba(201, 59, 91, 0.08) 0%, transparent 45%),
+                url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C59B4B' stroke-width='0.75' stroke-opacity='0.22'%3E%3Cpath d='M48 0 L96 48 L48 96 L0 48 Z'/%3E%3Cpath d='M48 14 L82 48 L48 82 L14 48 Z'/%3E%3Ccircle cx='48' cy='48' r='16'/%3E%3Ccircle cx='48' cy='48' r='6' stroke='%23C93B5B' stroke-opacity='0.18'/%3E%3Cpath d='M0 0 L18 18 M96 0 L78 18 M0 96 L18 78 M96 96 L78 78'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: 100% 100%, 100% 100%, 100% 100%, 88px 88px;
+        }
+
+        /* Royal Crimson Velvet Pattern for Hero, Timers, and Banners */
+        .crimson-pattern {
+            background-color: #3B0918;
+            background-image:
+                radial-gradient(circle at 50% 0%, rgba(201, 59, 91, 0.28) 0%, transparent 65%),
+                url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F3D58D' stroke-width='0.7' stroke-opacity='0.16'%3E%3Cpath d='M36 0 L72 36 L36 72 L0 36 Z'/%3E%3Ccircle cx='36' cy='36' r='14'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: 100% 100%, 68px 68px;
+        }
+
+        /* Metallic Gold Gradient Typography */
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #FCE3A1 0%, #D9AC54 45%, #FFF1C2 75%, #B88732 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 2px 6px rgba(45, 4, 16, 0.45));
+        }
+
+        /* =====================================================================
+           ROYAL PALACE 3-TAP GATE STYLES
+           ===================================================================== */
+        #gate-overlay {
+            perspective: 1800px;
+            transition: opacity 1.15s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .gate-door {
+            position: relative;
+            width: 50%;
+            height: 100%;
+            background:
+                radial-gradient(circle at 50% 35%, rgba(122, 17, 48, 0.65) 0%, rgba(45, 4, 16, 0.96) 80%),
+                url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F3D58D' stroke-width='0.8' stroke-opacity='0.14'%3E%3Cpath d='M40 0 L80 40 L40 80 L0 40 Z'/%3E%3Ccircle cx='40' cy='40' r='18'/%3E%3Ccircle cx='40' cy='40' r='8'/%3E%3C/g%3E%3C/svg%3E");
+            background-color: #2D0410;
+            transition: transform 1.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.8s ease;
+            backface-visibility: hidden;
+            overflow: hidden;
+        }
+
+        .gate-door-right {
+            transform-origin: right center;
+            border-left: 2px solid #C59B4B;
+            box-shadow: inset 12px 0 30px rgba(0, 0, 0, 0.65);
+        }
+
+        .gate-door-left {
+            transform-origin: left center;
+            border-right: 2px solid #C59B4B;
+            box-shadow: inset -12px 0 30px rgba(0, 0, 0, 0.65);
+        }
+
+        /* Progressive Opening Stages (RTL: Right door hinges on right, Left door hinges on left) */
+        .gate-stage-1 .gate-door-right {
+            transform: rotateY(-14deg);
+        }
+        .gate-stage-1 .gate-door-left {
+            transform: rotateY(14deg);
+        }
+
+        .gate-stage-2 .gate-door-right {
+            transform: rotateY(-34deg);
+        }
+        .gate-stage-2 .gate-door-left {
+            transform: rotateY(34deg);
+        }
+
+        .gate-stage-3 .gate-door-right {
+            transform: rotateY(-108deg);
+        }
+        .gate-stage-3 .gate-door-left {
+            transform: rotateY(108deg);
+        }
+
+        /* Golden Light Beam Leaking Through Gate Seam */
+        #gate-light-seam {
+            opacity: 0;
+            transform: scaleX(0.2);
+            transition: opacity 0.8s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .gate-stage-1 #gate-light-seam {
+            opacity: 0.45;
+            transform: scaleX(1);
+        }
+        .gate-stage-2 #gate-light-seam {
+            opacity: 0.85;
+            transform: scaleX(2.6);
+        }
+        .gate-stage-3 #gate-light-seam {
+            opacity: 1;
+            transform: scaleX(16);
+        }
+
+        /* Hanging Lantern Gentle Sway */
+        @keyframes lanternSway {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+        .lantern-sway-1 {
+            transform-origin: top center;
+            animation: lanternSway 4.2s ease-in-out infinite;
+        }
+        .lantern-sway-2 {
+            transform-origin: top center;
+            animation: lanternSway 5.1s ease-in-out infinite reverse;
+        }
+
+        /* Central Islamic Star Knocker Pulse */
+        @keyframes knockerGlow {
+            0%, 100% {
+                transform: scale(1);
+                filter: drop-shadow(0 0 12px rgba(243, 213, 141, 0.45));
+            }
+            50% {
+                transform: scale(1.06);
+                filter: drop-shadow(0 0 24px rgba(243, 213, 141, 0.85));
+            }
+        }
+        .knocker-pulse {
+            animation: knockerGlow 2.8s ease-in-out infinite;
+        }
+
+        /* Gate Shake Feedback on Tap */
+        @keyframes gateTapPulse {
+            0% { transform: scale(1); }
+            40% { transform: scale(0.95); }
+            100% { transform: scale(1); }
+        }
+        .tap-feedback {
+            animation: gateTapPulse 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* =====================================================================
+           FLOATING ROSE PETALS & GOLDEN SPARKLES
+           ===================================================================== */
+        @keyframes floatPetal {
+            0% {
+                transform: translateY(-10vh) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.72;
+            }
+            85% {
+                opacity: 0.65;
+            }
+            100% {
+                transform: translateY(110vh) translateX(45px) rotate(320deg);
+                opacity: 0;
+            }
+        }
+
+        .floating-petal {
+            position: fixed;
+            top: -40px;
+            pointer-events: none;
+            z-index: 30;
+            animation: floatPetal linear infinite;
+        }
+
+        /* =====================================================================
+           CINEMATIC SLOW-MOTION SCROLL REVEAL SYSTEM
+           ===================================================================== */
+        .reveal-luxury {
+            opacity: 0;
+            transform: translateY(46px) scale(0.96);
+            filter: blur(6px);
+            transition:
+                opacity 1.45s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 1.45s cubic-bezier(0.16, 1, 0.3, 1),
+                filter 1.25s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform, filter;
+        }
+
+        .reveal-luxury.visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+            filter: blur(0px);
+        }
+
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(34px) translateY(18px);
+            filter: blur(4px);
+            transition:
+                opacity 1.5s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 1.5s cubic-bezier(0.16, 1, 0.3, 1),
+                filter 1.3s ease;
+        }
+
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-34px) translateY(18px);
+            filter: blur(4px);
+            transition:
+                opacity 1.5s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 1.5s cubic-bezier(0.16, 1, 0.3, 1),
+                filter 1.3s ease;
+        }
+
+        .reveal-right.visible,
+        .reveal-left.visible {
+            opacity: 1;
+            transform: translateX(0) translateY(0);
+            filter: blur(0px);
+        }
+
+        .reveal-stagger {
+            opacity: 0;
+            transform: translateY(24px);
+            transition:
+                opacity 1.25s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 1.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .visible .reveal-stagger {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .visible .stagger-1 { transition-delay: 0.18s; }
+        .visible .stagger-2 { transition-delay: 0.36s; }
+        .visible .stagger-3 { transition-delay: 0.54s; }
+        .visible .stagger-4 { transition-delay: 0.72s; }
+        .visible .stagger-5 { transition-delay: 0.90s; }
+
+        .reveal-bloom {
+            opacity: 0;
+            transform: scale(0.75) rotate(-8deg);
+            transition:
+                opacity 1.65s cubic-bezier(0.16, 1, 0.3, 1) 0.25s,
+                transform 1.65s cubic-bezier(0.16, 1, 0.3, 1) 0.25s;
+        }
+
+        .visible .reveal-bloom {
+            opacity: 0.92;
+            transform: scale(1) rotate(0deg);
+        }
+
+        @keyframes cardGoldenSheen {
+            0% { transform: translateX(120%) skewX(-20deg); opacity: 0; }
+            35% { opacity: 0.55; }
+            100% { transform: translateX(-140%) skewX(-20deg); opacity: 0; }
+        }
+
+        .luxury-card {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 243, 246, 0.94) 100%);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(197, 155, 75, 0.45);
+            box-shadow: 0 14px 36px -12px rgba(59, 9, 24, 0.1), 0 4px 16px -4px rgba(201, 59, 91, 0.12);
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+
+        .luxury-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 45%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(243, 213, 141, 0.28), transparent);
+            transform: translateX(120%) skewX(-20deg);
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .luxury-card.visible::after {
+            animation: cardGoldenSheen 2.1s cubic-bezier(0.16, 1, 0.3, 1) 0.25s forwards;
+        }
+
+        /* Responsive Google Map Wrapper */
+        .map-wrapper {
+            position: relative;
+            width: 100%;
+            min-height: 280px;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 1.25rem;
+        }
+        .map-wrapper iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body class="gate-locked arabesque-bg antialiased selection:bg-roseVibrant selection:text-white">
+
+    <!-- Top Golden-Rose Reading Progress Ribbon -->
+    <div id="scroll-progress-wrap" class="fixed top-0 inset-x-0 h-1 z-40 bg-crimsonRoyal/10 pointer-events-none opacity-0 transition-opacity duration-700">
+        <div id="scroll-progress-bar" class="h-full w-0 bg-gradient-to-l from-goldLight via-goldPrimary to-roseVibrant shadow-[0_0_8px_rgba(197,155,75,0.7)] transition-all duration-150"></div>
+    </div>
+
+    <!-- Floating Ambient Audio Toggle Button -->
+    <button id="audio-toggle"
+            type="button"
+            aria-label="تبديل الصوت"
+            class="hidden fixed bottom-4 left-4 z-40 w-11 h-11 rounded-full crimson-pattern border border-goldPrimary/70 text-goldLight shadow-lg flex items-center justify-center hover:scale-105 active:scale-95 transition-transform">
+        <svg id="audio-icon-on" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path>
+        </svg>
+        <svg id="audio-icon-off" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15zM17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"></path>
+        </svg>
+    </button>
+
+    <!-- ===================================================================== -->
+    <!-- REUSABLE MULTI-COLORED LUXURY ROSE & BOTANICAL SVG SPRITES            -->
+    <!-- ===================================================================== -->
+    <svg class="hidden" aria-hidden="true">
+        <defs>
+            <!-- Deep Crimson Red Rose -->
+            <g id="rose-red">
+                <circle cx="50" cy="50" r="42" fill="#6E0D25"/>
+                <path d="M50 12 C72 12 88 28 88 50 C88 72 72 88 50 88 C28 88 12 72 12 50 C12 28 28 12 50 12 Z" fill="#9B1536"/>
+                <path d="M50 18 C68 20 80 34 78 52 C76 68 62 80 46 78 C30 76 20 62 22 46 C24 30 34 16 50 18 Z" fill="#C21E48"/>
+                <path d="M50 25 C63 25 73 35 73 48 C73 61 63 71 50 71 C37 71 27 61 27 48 C27 35 37 25 50 25 Z" fill="#E1365F"/>
+                <path d="M50 32 C59 32 66 39 66 48 C66 57 59 64 50 64 C41 64 34 57 34 48 C34 39 41 32 50 32 Z" fill="#F25C80"/>
+                <path d="M44 46 C44 40 56 40 56 47 C56 54 45 55 45 48 C45 44 52 44 52 48" fill="none" stroke="#6E0D25" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+
+            <!-- Vibrant Pink Rose -->
+            <g id="rose-pink">
+                <circle cx="50" cy="50" r="42" fill="#B52B55"/>
+                <path d="M50 12 C72 14 86 30 86 50 C86 70 70 86 50 86 C30 86 14 70 14 50 C14 30 28 10 50 12 Z" fill="#DC4973"/>
+                <path d="M50 20 C66 20 78 32 78 48 C78 64 66 76 50 76 C34 76 22 64 22 48 C22 32 34 20 50 20 Z" fill="#F27297"/>
+                <path d="M50 28 C61 28 70 37 70 48 C70 59 61 68 50 68 C39 68 30 59 30 48 C30 37 39 28 50 28 Z" fill="#FF9BB8"/>
+                <path d="M44 46 C44 41 56 41 56 47 C56 53 45 54 45 48 C45 45 52 45 52 48" fill="none" stroke="#9E1E44" stroke-width="2.4" stroke-linecap="round"/>
+            </g>
+
+            <!-- Soft Blush / Ivory Rose -->
+            <g id="rose-blush">
+                <circle cx="50" cy="50" r="42" fill="#E69DB0"/>
+                <path d="M50 13 C71 13 87 29 87 50 C87 71 71 87 50 87 C29 87 13 71 13 50 C13 29 29 13 50 13 Z" fill="#F8C6D4"/>
+                <path d="M50 21 C65 21 77 33 77 48 C77 63 65 75 50 75 C35 75 23 63 23 48 C23 33 35 21 50 21 Z" fill="#FFE0E9"/>
+                <path d="M50 29 C60 29 69 38 69 48 C69 58 60 67 50 67 C40 67 31 58 31 48 C31 38 40 29 50 29 Z" fill="#FFF5F8"/>
+                <path d="M44 46 C44 41 56 41 56 47 C56 53 45 54 45 48" fill="none" stroke="#D17890" stroke-width="2.2" stroke-linecap="round"/>
+            </g>
+
+            <!-- Metallic Gold Rose -->
+            <g id="rose-gold">
+                <circle cx="50" cy="50" r="42" fill="#8E6822"/>
+                <path d="M50 13 C71 13 87 29 87 50 C87 71 71 87 50 87 C29 87 13 71 13 50 C13 29 29 13 50 13 Z" fill="#C59B4B"/>
+                <path d="M50 21 C65 21 77 33 77 48 C77 63 65 75 50 75 C35 75 23 63 23 48 C23 33 35 21 50 21 Z" fill="#E5C06E"/>
+                <path d="M50 29 C60 29 69 38 69 48 C69 58 60 67 50 67 C40 67 31 58 31 48 C31 38 40 29 50 29 Z" fill="#FAE2A6"/>
+                <path d="M44 46 C44 41 56 41 56 47 C56 53 45 54 45 48" fill="none" stroke="#8E6822" stroke-width="2.2" stroke-linecap="round"/>
+            </g>
+
+            <!-- Rich Corner Floral Bouquet (Multiple Roses + Leaves) -->
+            <g id="floral-bouquet">
+                <!-- Emerald & Gold Leaves -->
+                <path d="M180 25 Q215 10 232 32 Q205 45 180 25 Z" fill="#2A5B43" opacity="0.88"/>
+                <path d="M145 15 Q175 -5 198 18 Q170 32 145 15 Z" fill="#3B7557" opacity="0.85"/>
+                <path d="M205 65 Q238 60 235 90 Q208 88 205 65 Z" fill="#2A5B43" opacity="0.88"/>
+                <path d="M195 105 Q225 112 215 138 Q192 126 195 105 Z" fill="#C59B4B" opacity="0.78"/>
+                <path d="M115 22 Q132 2 152 18 Q132 34 115 22 Z" fill="#C59B4B" opacity="0.78"/>
+                <path d="M168 95 Q195 115 178 142 Q158 118 168 95 Z" fill="#3B7557" opacity="0.82"/>
+                <!-- Golden Vine Tendrils -->
+                <path d="M185 35 Q120 22 65 42" fill="none" stroke="#C59B4B" stroke-width="1.6" opacity="0.7"/>
+                <path d="M195 45 Q210 110 185 165" fill="none" stroke="#C59B4B" stroke-width="1.6" opacity="0.7"/>
+                <!-- Layered Roses -->
+                <use href="#rose-blush" transform="translate(115, 6) scale(0.55)"/>
+                <use href="#rose-gold" transform="translate(168, 82) scale(0.58)"/>
+                <use href="#rose-pink" transform="translate(148, 8) scale(0.68)"/>
+                <use href="#rose-blush" transform="translate(172, 42) scale(0.65)"/>
+                <use href="#rose-red" transform="translate(162, 12) scale(0.78)"/>
+                <!-- Small Rosebuds -->
+                <circle cx="92" cy="34" r="7" fill="#E1365F"/>
+                <circle cx="192" cy="142" r="7" fill="#F27297"/>
+            </g>
+        </defs>
+    </svg>
+
+    <!-- Floating Rose Petals Container -->
+    <div id="floating-petals" aria-hidden="true"></div>
+
+    <!-- ===================================================================== -->
+    <!-- ROYAL 3-TAP PALACE GATE OVERLAY WITH LUSH BOTTOM ROSE GARDEN          -->
+    <!-- ===================================================================== -->
+    <div id="gate-overlay"
+         role="button"
+         tabindex="0"
+         aria-label="بوابة الدعوة الملكية - انقر ثلاث نقرات لفتح البوابة"
+         class="fixed inset-0 z-50 flex flex-col justify-between bg-burgundyDeep select-none cursor-pointer overflow-hidden">
+
+        <!-- Golden Light Beam Behind Doors -->
+        <div id="gate-light-seam"
+             class="pointer-events-none absolute inset-y-0 left-1/2 -translate-x-1/2 w-10 bg-gradient-to-r from-transparent via-goldLight to-transparent blur-md z-10">
+        </div>
+
+        <!-- Double Palace Doors Container -->
+        <div class="absolute inset-0 flex w-full h-full">
+            <!-- RIGHT DOOR (In RTL, visually on the right side) -->
+            <div class="gate-door gate-door-right flex flex-col justify-between">
+                <!-- Engraved Golden Frame -->
+                <div class="absolute inset-3 sm:inset-5 border border-goldPrimary/45 rounded-tl-3xl pointer-events-none"></div>
+                <div class="absolute inset-5 sm:inset-8 border border-goldLight/25 rounded-tl-2xl pointer-events-none"></div>
+
+                <!-- Ornamental Medallion on Right Door -->
+                <div class="my-auto ml-6 sm:ml-14 mr-auto opacity-35 pointer-events-none">
+                    <svg class="w-28 h-28 sm:w-44 sm:h-44 text-goldLight" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.1">
+                        <polygon points="60,6 74,26 98,22 94,46 114,60 94,74 98,98 74,94 60,114 46,94 22,98 26,74 6,60 26,46 22,22 46,26"/>
+                        <circle cx="60" cy="60" r="28"/>
+                        <circle cx="60" cy="60" r="14"/>
+                    </svg>
+                </div>
+
+                <!-- Lush Multi-Colored Rose Garden Bottom Right -->
+                <div class="relative w-full h-40 sm:h-52 pointer-events-none z-20">
+                    <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-burgundyDeep via-crimsonRoyal/90 to-transparent"></div>
+                    <!-- Overlapping Bouquets & Individual Roses -->
+                    <svg class="w-48 h-40 sm:w-64 sm:h-52 absolute -bottom-4 -right-4 -scale-y-100" viewBox="0 0 240 200"><use href="#floral-bouquet"/></svg>
+                    <svg class="w-48 h-40 sm:w-64 sm:h-52 absolute -bottom-3 left-2 -scale-x-100 -scale-y-100" viewBox="0 0 240 200"><use href="#floral-bouquet"/></svg>
+                    <svg class="w-16 h-16 sm:w-20 sm:h-20 absolute bottom-2 right-6" viewBox="0 0 100 100"><use href="#rose-red"/></svg>
+                    <svg class="w-14 h-14 sm:w-18 sm:h-18 absolute bottom-9 right-16" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                    <svg class="w-16 h-16 sm:w-20 sm:h-20 absolute bottom-1 right-24" viewBox="0 0 100 100"><use href="#rose-blush"/></svg>
+                    <svg class="w-14 h-14 sm:w-18 sm:h-18 absolute bottom-8 right-36" viewBox="0 0 100 100"><use href="#rose-gold"/></svg>
+                    <svg class="w-16 h-16 sm:w-20 sm:h-20 absolute bottom-2 left-2" viewBox="0 0 100 100"><use href="#rose-red"/></svg>
+                    <svg class="w-14 h-14 sm:w-16 sm:h-16 absolute bottom-10 left-12" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                </div>
+            </div>
+
+            <!-- LEFT DOOR (In RTL, visually on the left side) -->
+            <div class="gate-door gate-door-left flex flex-col justify-between">
+                <!-- Engraved Golden Frame -->
+                <div class="absolute inset-3 sm:inset-5 border border-goldPrimary/45 rounded-tr-3xl pointer-events-none"></div>
+                <div class="absolute inset-5 sm:inset-8 border border-goldLight/25 rounded-tr-2xl pointer-events-none"></div>
+
+                <!-- Ornamental Medallion on Left Door -->
+                <div class="my-auto mr-6 sm:mr-14 ml-auto opacity-35 pointer-events-none">
+                    <svg class="w-28 h-28 sm:w-44 sm:h-44 text-goldLight" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.1">
+                        <polygon points="60,6 74,26 98,22 94,46 114,60 94,74 98,98 74,94 60,114 46,94 22,98 26,74 6,60 26,46 22,22 46,26"/>
+                        <circle cx="60" cy="60" r="28"/>
+                        <circle cx="60" cy="60" r="14"/>
+                    </svg>
+                </div>
+
+                <!-- Lush Multi-Colored Rose Garden Bottom Left -->
+                <div class="relative w-full h-40 sm:h-52 pointer-events-none z-20">
+                    <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-burgundyDeep via-crimsonRoyal/90 to-transparent"></div>
+                    <svg class="w-48 h-40 sm:w-64 sm:h-52 absolute -bottom-4 -left-4 -scale-x-100 -scale-y-100" viewBox="0 0 240 200"><use href="#floral-bouquet"/></svg>
+                    <svg class="w-48 h-40 sm:w-64 sm:h-52 absolute -bottom-3 right-2 -scale-y-100" viewBox="0 0 240 200"><use href="#floral-bouquet"/></svg>
+                    <svg class="w-16 h-16 sm:w-20 sm:h-20 absolute bottom-2 left-6" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                    <svg class="w-14 h-14 sm:w-18 sm:h-18 absolute bottom-9 left-16" viewBox="0 0 100 100"><use href="#rose-red"/></svg>
+                    <svg class="w-16 h-16 sm:w-20 sm:h-20 absolute bottom-1 left-24" viewBox="0 0 100 100"><use href="#rose-gold"/></svg>
+                    <svg class="w-14 h-14 sm:w-18 sm:h-18 absolute bottom-8 left-36" viewBox="0 0 100 100"><use href="#rose-blush"/></svg>
+                    <svg class="w-16 h-16 sm:w-20 sm:h-20 absolute bottom-2 right-2" viewBox="0 0 100 100"><use href="#rose-red"/></svg>
+                    <svg class="w-14 h-14 sm:w-16 sm:h-16 absolute bottom-10 right-12" viewBox="0 0 100 100"><use href="#rose-blush"/></svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Top Royal Arch Crown & Hanging Golden Lanterns -->
+        <div id="gate-crown" class="relative z-30 w-full pt-4 sm:pt-7 px-4 text-center pointer-events-none transition-all duration-700">
+            <div class="max-w-lg mx-auto relative">
+                <!-- Golden Arch SVG -->
+                <svg class="w-full h-14 sm:h-20 text-goldPrimary/80" viewBox="0 0 400 70" fill="none">
+                    <path d="M10 65 Q200 -15 390 65" stroke="currentColor" stroke-width="2"/>
+                    <path d="M35 65 Q200 2 365 65" stroke="#F3D58D" stroke-width="1" stroke-dasharray="4 4"/>
+                    <circle cx="200" cy="18" r="5" fill="#F3D58D"/>
+                </svg>
+
+                <!-- Hanging Lanterns -->
+                <div class="absolute top-8 right-8 sm:right-14 lantern-sway-1">
+                    <svg class="w-7 h-14 sm:w-9 sm:h-16 text-goldLight" viewBox="0 0 40 80" fill="none">
+                        <line x1="20" y1="0" x2="20" y2="22" stroke="#C59B4B" stroke-width="1.5"/>
+                        <path d="M12 26 L28 26 L32 38 L26 62 L14 62 L8 38 Z" fill="rgba(243,213,141,0.22)" stroke="#F3D58D" stroke-width="1.5"/>
+                        <circle cx="20" cy="44" r="4" fill="#FFF1C2"/>
+                    </svg>
+                </div>
+                <div class="absolute top-8 left-8 sm:left-14 lantern-sway-2">
+                    <svg class="w-7 h-14 sm:w-9 sm:h-16 text-goldLight" viewBox="0 0 40 80" fill="none">
+                        <line x1="20" y1="0" x2="20" y2="22" stroke="#C59B4B" stroke-width="1.5"/>
+                        <path d="M12 26 L28 26 L32 38 L26 62 L14 62 L8 38 Z" fill="rgba(243,213,141,0.22)" stroke="#F3D58D" stroke-width="1.5"/>
+                        <circle cx="20" cy="44" r="4" fill="#FFF1C2"/>
+                    </svg>
+                </div>
+
+                <p class="font-amiri text-base sm:text-xl text-goldLight/95 tracking-wide -mt-3">
+                    بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                </p>
+            </div>
+        </div>
+
+        <!-- Center Royal Islamic Star Knocker & Interactive Prompt -->
+        <div id="gate-center-ui" class="relative z-30 my-auto flex flex-col items-center justify-center px-4 text-center transition-all duration-700">
+            <!-- 12-Pointed Star Door Knocker Emblem -->
+            <div id="gate-knocker" class="knocker-pulse relative w-32 h-32 sm:w-40 sm:h-40 flex items-center justify-center">
+                <svg class="w-full h-full text-goldLight" viewBox="0 0 160 160" fill="none">
+                    <!-- Outer Halo -->
+                    <circle cx="80" cy="80" r="74" stroke="#C59B4B" stroke-width="1.5" stroke-dasharray="3 3"/>
+                    <circle cx="80" cy="80" r="66" fill="rgba(45, 4, 16, 0.88)" stroke="#F3D58D" stroke-width="2"/>
+                    <!-- 12-Pointed Islamic Star -->
+                    <polygon points="80,18 93,38 117,33 112,57 134,70 116,86 126,108 102,108 92,130 74,114 54,126 50,102 26,100 38,79 22,60 45,52 44,28 67,36"
+                             fill="rgba(197, 155, 75, 0.18)" stroke="#F3D58D" stroke-width="1.6"/>
+                    <circle cx="80" cy="80" r="34" fill="#3B0918" stroke="#C59B4B" stroke-width="1.8"/>
+                </svg>
+                <!-- Center Monogram / Crown Icon -->
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                    <span class="font-ruqaa text-2xl sm:text-3xl gold-text-gradient leading-none">م &amp; ط</span>
+                    <span class="mt-1 text-[10px] sm:text-xs text-roseBlush font-medium">افتح البوابة</span>
+                </div>
+            </div>
+
+            <!-- Interactive 3-Tap Progress Dots & Instruction -->
+            <div class="mt-5 px-5 py-3 rounded-2xl bg-burgundyDeep/85 backdrop-blur-md border border-goldPrimary/55 shadow-xl max-w-xs sm:max-w-sm">
+                <div class="flex items-center justify-center gap-3 mb-2">
+                    <span id="dot-1" class="w-3.5 h-3.5 rounded-full border border-goldLight bg-transparent transition-all duration-300"></span>
+                    <span id="dot-2" class="w-3.5 h-3.5 rounded-full border border-goldLight bg-transparent transition-all duration-300"></span>
+                    <span id="dot-3" class="w-3.5 h-3.5 rounded-full border border-goldLight bg-transparent transition-all duration-300"></span>
+                </div>
+                <p id="gate-hint" class="font-amiri text-base sm:text-lg text-goldLight font-bold">
+                    انقر على البوابة ثلاث نقرات لفتحها
+                </p>
+            </div>
+        </div>
+
+        <!-- Bottom Spacer Above Rose Garden -->
+        <div class="h-24 sm:h-32 pointer-events-none"></div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MAIN WEDDING INVITATION CONTENT                                       -->
+    <!-- ===================================================================== -->
+    <main class="relative z-10 max-w-4xl mx-auto px-3.5 sm:px-6 py-6 sm:py-12 space-y-6 sm:space-y-10">
+
+        <!-- HERO SECTION: COUPLE NAMES & OPENING QUOTE -->
+        <header class="reveal-luxury rounded-3xl crimson-pattern text-blushSilk border-2 border-goldPrimary/65 p-6 sm:p-12 md:p-14 text-center shadow-2xl relative overflow-hidden">
+            <!-- Corner Rose Bouquets -->
+            <svg class="reveal-bloom w-32 h-24 sm:w-44 sm:h-36 absolute -top-2 -right-2 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+            <svg class="reveal-bloom w-32 h-24 sm:w-44 sm:h-36 absolute -top-2 -left-2 -scale-x-100 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+            <svg class="reveal-bloom w-28 h-22 sm:w-36 sm:h-28 absolute -bottom-2 -right-2 -scale-y-100 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+            <svg class="reveal-bloom w-28 h-22 sm:w-36 sm:h-28 absolute -bottom-2 -left-2 -scale-x-100 -scale-y-100 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+
+            <div class="relative z-10 max-w-2xl mx-auto pt-4 sm:pt-2">
+                <!-- Rose Trio Ornament -->
+                <div class="flex items-center justify-center gap-2 mb-3">
+                    <svg class="w-6 h-6" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                    <svg class="w-8 h-8" viewBox="0 0 100 100"><use href="#rose-gold"/></svg>
+                    <svg class="w-6 h-6" viewBox="0 0 100 100"><use href="#rose-red"/></svg>
+                </div>
+
+                <span class="inline-block px-4 py-1 rounded-full bg-roseVibrant/25 border border-goldPrimary/45 text-goldLight text-xs sm:text-sm font-medium tracking-wider mb-4">
+                    حفل زفاف
+                </span>
+
+                <!-- Couple Names: Kept Cleanly on One Line for Mobile & Desktop -->
+                <h1 class="font-ruqaa text-[2.35rem] leading-tight sm:text-6xl md:text-7xl gold-text-gradient py-2 whitespace-nowrap">
+                    معاذ - طيبة
+                </h1>
+
+                <!-- Ornamental Gold Divider -->
+                <div class="my-4 sm:my-6 flex items-center justify-center gap-3">
+                    <span class="h-px w-14 sm:w-24 bg-gradient-to-l from-goldPrimary to-transparent"></span>
+                    <svg class="w-5 h-5 text-goldLight" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L14.8 8.8L22 9.5L16.5 14.2L18.2 21.3L12 17.5L5.8 21.3L7.5 14.2L2 9.5L9.2 8.8L12 2Z"/>
+                    </svg>
+                    <span class="h-px w-14 sm:w-24 bg-gradient-to-r from-goldPrimary to-transparent"></span>
+                </div>
+
+                <!-- Hero Subtitle Quote -->
+                <p class="font-amiri text-lg sm:text-2xl md:text-[1.65rem] text-blushSilk/95 leading-relaxed sm:leading-loose px-1">
+                    "تعالوا لنرسُمُ ملامحَ حلمٍ تحقّق، ونحتفي بقلبينِ اختارا أن يقطعا دربَ الحياةِ يداً بيد."
+                </p>
+
+                <!-- Quick Date Pill -->
+                <div class="mt-6 sm:mt-8 inline-flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-4 px-5 py-3 rounded-2xl bg-burgundyDeep/90 border border-goldPrimary/50 text-goldLight text-xs sm:text-base shadow-inner w-full max-w-xs sm:max-w-fit">
+                    <span class="font-bold">السبت، 3 أبريل 2027م</span>
+                    <span class="hidden sm:inline text-roseBlush/60">|</span>
+                    <span>الساعة التاسعة ليلاً</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- SECTION: HONORIFIC FAMILIES INVITATION (دعوة العائلتين الكريمتين) -->
+        <section class="reveal-luxury luxury-card rounded-3xl p-6 sm:p-10 md:p-12 text-center relative overflow-hidden">
+            <!-- Blooming Corner Rose Bouquets -->
+            <svg class="reveal-bloom w-28 h-24 sm:w-40 sm:h-32 absolute -top-2 -right-2 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+            <svg class="reveal-bloom w-28 h-24 sm:w-40 sm:h-32 absolute -top-2 -left-2 -scale-x-100 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+
+            <div class="relative z-10 max-w-3xl mx-auto">
+                <!-- Ornamental Top Rose Trio -->
+                <div class="reveal-stagger stagger-1 flex items-center justify-center gap-2 mb-2">
+                    <svg class="w-5 h-5" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                    <svg class="w-7 h-7" viewBox="0 0 100 100"><use href="#rose-gold"/></svg>
+                    <svg class="w-5 h-5" viewBox="0 0 100 100"><use href="#rose-red"/></svg>
+                </div>
+
+                <!-- Header: تتشرف -->
+                <h2 class="reveal-stagger stagger-1 font-amiri text-3xl sm:text-5xl font-bold text-crimsonRoyal tracking-wide">
+                    تتشرف
+                </h2>
+
+                <!-- Symmetrical Two-Column Grid Ensuring Exact Vertical Alignment -->
+                <div class="mt-6 sm:mt-8 grid grid-cols-[1fr_auto_1fr] items-stretch gap-x-2 sm:gap-x-6">
+                    
+                    <!-- ROW 1: THE TWO FAMILIES -->
+                    <!-- Right Column: Groom's Family -->
+                    <div class="reveal-stagger stagger-2 flex flex-col items-center justify-center rounded-2xl bg-blushWarm/80 border border-goldPrimary/45 px-2.5 py-4 sm:px-6 sm:py-5 shadow-sm">
+                        <span class="text-xs sm:text-sm font-bold text-roseVibrant mb-1">عائلة /</span>
+                        <p class="font-amiri text-base sm:text-2xl md:text-[1.65rem] font-bold text-crimsonRoyal leading-snug">
+                            عبدالله محمد آل عبدالسلام
+                        </p>
+                    </div>
+
+                    <!-- Center Connector: و -->
+                    <div class="reveal-stagger stagger-2 flex flex-col items-center justify-center">
+                        <div class="w-px flex-1 bg-gradient-to-b from-transparent via-goldPrimary/60 to-goldPrimary/60"></div>
+                        <span class="my-1.5 w-8 h-8 sm:w-10 sm:h-10 rounded-full crimson-pattern border border-goldLight text-goldLight font-amiri text-lg sm:text-2xl font-bold flex items-center justify-center shadow-md">
+                            و
+                        </span>
+                        <div class="w-px flex-1 bg-gradient-to-t from-transparent via-goldPrimary/60 to-goldPrimary/60"></div>
+                    </div>
+
+                    <!-- Left Column: Bride's Family -->
+                    <div class="reveal-stagger stagger-2 flex flex-col items-center justify-center rounded-2xl bg-blushWarm/80 border border-goldPrimary/45 px-2.5 py-4 sm:px-6 sm:py-5 shadow-sm">
+                        <span class="text-xs sm:text-sm font-bold text-roseVibrant mb-1">عائلة /</span>
+                        <p class="font-amiri text-base sm:text-2xl md:text-[1.65rem] font-bold text-crimsonRoyal leading-snug">
+                            محمد فاضل السناني
+                        </p>
+                    </div>
+
+                    <!-- ROW 2: VERTICAL CONNECTING STEMS -->
+                    <div class="reveal-stagger stagger-3 flex justify-center py-2">
+                        <div class="h-6 sm:h-8 w-px bg-gradient-to-b from-goldPrimary to-roseVibrant/60 relative">
+                            <span class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 rotate-45 bg-goldPrimary"></span>
+                        </div>
+                    </div>
+                    <div></div>
+                    <div class="reveal-stagger stagger-3 flex justify-center py-2">
+                        <div class="h-6 sm:h-8 w-px bg-gradient-to-b from-goldPrimary to-roseVibrant/60 relative">
+                            <span class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 rotate-45 bg-goldPrimary"></span>
+                        </div>
+                    </div>
+
+                    <!-- ROW 3: BRIDGING INVITATION PHRASE ACROSS BOTH COLUMNS -->
+                    <div class="reveal-stagger stagger-3 col-span-3 my-1 sm:my-2">
+                        <div class="inline-flex items-center justify-center gap-2 sm:gap-4 px-5 sm:px-10 py-2.5 sm:py-3 rounded-full crimson-pattern border border-goldPrimary/60 shadow-md">
+                            <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" viewBox="0 0 100 100"><use href="#rose-blush"/></svg>
+                            <p class="font-amiri text-lg sm:text-2xl md:text-3xl font-bold text-goldLight tracking-wide">
+                                بدعوتكم لحضور حفل زفاف
+                            </p>
+                            <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" viewBox="0 0 100 100"><use href="#rose-blush"/></svg>
+                        </div>
+                    </div>
+
+                    <!-- ROW 4: VERTICAL CONNECTING STEMS TO SON & DAUGHTER -->
+                    <div class="reveal-stagger stagger-4 flex justify-center py-2">
+                        <div class="h-6 sm:h-8 w-px bg-gradient-to-b from-roseVibrant/60 to-goldPrimary relative">
+                            <span class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 rotate-45 bg-roseVibrant"></span>
+                        </div>
+                    </div>
+                    <div></div>
+                    <div class="reveal-stagger stagger-4 flex justify-center py-2">
+                        <div class="h-6 sm:h-8 w-px bg-gradient-to-b from-roseVibrant/60 to-goldPrimary relative">
+                            <span class="absolute -bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 rotate-45 bg-roseVibrant"></span>
+                        </div>
+                    </div>
+
+                    <!-- ROW 5: GROOM DIRECTLY UNDER HIS FAMILY & BRIDE DIRECTLY UNDER HER FAMILY -->
+                    <!-- Directly Below عائلة/عبدالله محمد آل عبدالسلام -->
+                    <div class="reveal-stagger stagger-4 flex flex-col items-center justify-center rounded-2xl bg-gradient-to-b from-blushWarm to-white border-2 border-goldPrimary/60 px-3 py-4 sm:px-6 sm:py-5 shadow-md">
+                        <span class="text-xs sm:text-base font-bold text-roseVelvet mb-1">ابنها /</span>
+                        <p class="font-ruqaa text-2xl sm:text-4xl text-crimsonRoyal drop-shadow-sm">
+                            معاذ
+                        </p>
+                    </div>
+
+                    <!-- Center Heart Ornament -->
+                    <div class="reveal-stagger stagger-4 flex items-center justify-center">
+                        <svg class="w-6 h-6 sm:w-8 sm:h-8 text-roseVibrant" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+
+                    <!-- Directly Below عائلة/محمد فاضل السناني -->
+                    <div class="reveal-stagger stagger-4 flex flex-col items-center justify-center rounded-2xl bg-gradient-to-b from-blushWarm to-white border-2 border-goldPrimary/60 px-3 py-4 sm:px-6 sm:py-5 shadow-md">
+                        <span class="text-xs sm:text-base font-bold text-roseVelvet mb-1">ابنتها /</span>
+                        <p class="font-ruqaa text-2xl sm:text-4xl text-crimsonRoyal drop-shadow-sm">
+                            طيبة
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: INVITATION MESSAGE (رسالة الدعوة) -->
+        <section class="reveal-luxury luxury-card rounded-3xl p-6 sm:p-10 md:p-12 text-center relative overflow-hidden">
+            <!-- Corner Rose Bouquets -->
+            <svg class="reveal-bloom w-28 h-24 sm:w-40 sm:h-32 absolute -top-2 -right-2 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+            <svg class="reveal-bloom w-28 h-24 sm:w-40 sm:h-32 absolute -bottom-2 -left-2 -scale-x-100 -scale-y-100 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+
+            <div class="relative z-10">
+                <div class="reveal-stagger stagger-1 inline-flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-crimsonRoyal to-roseVelvet text-goldLight mb-3 sm:mb-4 shadow-md border border-goldPrimary/50">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                    </svg>
+                </div>
+
+                <h2 class="reveal-stagger stagger-2 font-amiri text-2xl sm:text-4xl font-bold text-crimsonRoyal mb-4 sm:mb-6">
+                    رسالة الدعوة
+                </h2>
+
+                <div class="space-y-4 sm:space-y-5 max-w-2xl mx-auto font-amiri text-lg sm:text-2xl text-charcoalInk leading-relaxed sm:leading-loose">
+                    <p class="reveal-stagger stagger-3 text-roseVelvet font-bold">
+                        "لأن أجمل الحكايات هي التي تُكتب بحبر الوفاء، ولأن العمر يصبح أبهى حين تشرق فيه البدايات"
+                    </p>
+                    <p class="reveal-stagger stagger-4">
+                        "بكل معاني الود والمحبة، نتشرف بدعوتكم لحضور حفل زفافنا، وتكتمل فرحتنا ومسرتنا بمشاركتكم لنا هذه الليلة المباركة. أهلاً بكم في ليلةٍ يكتمل بها الفرح بحضوركم وتزهر بها أيامنا بأنسكم."
+                    </p>
+                </div>
+
+                <!-- Mini Rose Garland Accent -->
+                <div class="reveal-stagger stagger-5 mt-6 flex items-center justify-center gap-2">
+                    <svg class="w-6 h-6" viewBox="0 0 100 100"><use href="#rose-blush"/></svg>
+                    <svg class="w-7 h-7" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                    <svg class="w-8 h-8" viewBox="0 0 100 100"><use href="#rose-red"/></svg>
+                    <svg class="w-7 h-7" viewBox="0 0 100 100"><use href="#rose-gold"/></svg>
+                    <svg class="w-6 h-6" viewBox="0 0 100 100"><use href="#rose-blush"/></svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: COUNTDOWN TIMER & SAVE THE DATE (العد التنازلي + احفظ الموعد) -->
+        <section class="reveal-luxury luxury-card rounded-3xl p-5 sm:p-10 text-center relative overflow-hidden">
+            <!-- Top Left & Bottom Right Floral Accents -->
+            <svg class="reveal-bloom w-24 h-20 sm:w-36 sm:h-28 absolute -top-2 -left-2 -scale-x-100 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+            <svg class="reveal-bloom w-24 h-20 sm:w-36 sm:h-28 absolute -bottom-2 -right-2 -scale-y-100 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+
+            <div class="relative z-10">
+                <span class="reveal-stagger stagger-1 inline-block text-xs sm:text-sm font-bold tracking-widest text-roseVibrant uppercase">
+                    نترقب لقاءكم بكل شوق
+                </span>
+                <h2 class="reveal-stagger stagger-1 mt-1 font-amiri text-2xl sm:text-4xl font-bold text-crimsonRoyal">
+                    باقي على زفافنا
+                </h2>
+                <p class="reveal-stagger stagger-2 mt-1.5 text-xs sm:text-base text-charcoalInk/75">
+                    3 أبريل 2027 • الساعة 9:00 مساءً
+                </p>
+
+                <!-- Countdown Grid: Compact 4-Column Row on Mobile -->
+                <div id="countdown-grid" class="reveal-stagger stagger-3 mt-6 sm:mt-8 grid grid-cols-4 gap-2 sm:gap-5 max-w-2xl mx-auto">
+                    <!-- Days -->
+                    <div class="rounded-2xl crimson-pattern border border-goldPrimary/55 py-3.5 px-1 sm:p-6 text-blushSilk shadow-lg">
+                        <div id="cd-days" class="font-tajawal text-2xl sm:text-5xl font-extrabold gold-text-gradient tabular-nums">00</div>
+                        <div class="mt-1 sm:mt-2 text-[11px] sm:text-sm text-roseBlush font-medium">الأيام</div>
+                    </div>
+                    <!-- Hours -->
+                    <div class="rounded-2xl crimson-pattern border border-goldPrimary/55 py-3.5 px-1 sm:p-6 text-blushSilk shadow-lg">
+                        <div id="cd-hours" class="font-tajawal text-2xl sm:text-5xl font-extrabold gold-text-gradient tabular-nums">00</div>
+                        <div class="mt-1 sm:mt-2 text-[11px] sm:text-sm text-roseBlush font-medium">الساعات</div>
+                    </div>
+                    <!-- Minutes -->
+                    <div class="rounded-2xl crimson-pattern border border-goldPrimary/55 py-3.5 px-1 sm:p-6 text-blushSilk shadow-lg">
+                        <div id="cd-minutes" class="font-tajawal text-2xl sm:text-5xl font-extrabold gold-text-gradient tabular-nums">00</div>
+                        <div class="mt-1 sm:mt-2 text-[11px] sm:text-sm text-roseBlush font-medium">الدقائق</div>
+                    </div>
+                    <!-- Seconds -->
+                    <div class="rounded-2xl crimson-pattern border border-goldPrimary/55 py-3.5 px-1 sm:p-6 text-blushSilk shadow-lg">
+                        <div id="cd-seconds" class="font-tajawal text-2xl sm:text-5xl font-extrabold gold-text-gradient tabular-nums">00</div>
+                        <div class="mt-1 sm:mt-2 text-[11px] sm:text-sm text-roseBlush font-medium">الثواني</div>
+                    </div>
+                </div>
+
+                <!-- Save the Date: Google Calendar -->
+                <div class="reveal-stagger stagger-4 mt-7 sm:mt-8 pt-5 sm:pt-6 border-t border-roseVibrant/20 flex flex-col items-center">
+                    <p class="text-xs sm:text-sm font-medium text-charcoalInk/80 mb-3">احفظ الموعد في مفكرتك حتى لا يفوتك الفرح</p>
+                    <a id="google-calendar-btn"
+                       href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D8%AD%D9%81%D9%84+%D8%B2%D9%81%D8%A7%D9%81+%D9%85%D8%B9%D8%A7%D8%B0+%D9%88%D8%B7%D9%8A%D8%A8%D8%A9&dates=20270403T170000Z/20270403T210000Z&details=%D9%86%D8%AA%D8%B4%D8%B1%D9%81+%D8%A8%D8%AF%D8%B9%D9%88%D8%AA%D9%83%D9%85+%D9%84%D8%AD%D8%B6%D9%88%D8%B1+%D8%AD%D9%81%D9%84+%D8%B2%D9%81%D8%A7%D9%81+%D9%85%D8%B9%D8%A7%D8%B0+%D9%88%D8%B7%D9%8A%D8%A8%D8%A9.+%D8%A7%D9%84%D8%AF%D8%B9%D9%88%D8%A9+%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%AF%D8%A9+%D8%AA%D8%B4%D9%85%D9%84+%D8%AB%D9%84%D8%A7%D8%AB+%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5.&location=%D9%82%D8%A7%D8%B9%D8%A9+%D9%86%D9%88%D8%B1+%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%D8%8C+%D8%B5%D8%AD%D9%85+-+%D8%AF%D9%8A%D9%84+%D8%A2%D9%84+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+(https://maps.app.goo.gl/JREdk4YykhuNQnYF7)"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-3 px-7 py-3.5 rounded-full bg-gradient-to-l from-crimsonRoyal via-burgundyDeep to-roseVelvet text-goldLight border border-goldPrimary/65 font-bold text-sm sm:text-base shadow-lg hover:shadow-xl active:scale-95 transition-all">
+                        <svg class="w-5 h-5 text-goldLight shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                        </svg>
+                        <span>احفظ الموعد في تقويم جوجل</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: VENUE & LOCATION MAP (مكان الحفل) -->
+        <section class="reveal-luxury luxury-card rounded-3xl p-5 sm:p-10 text-center relative overflow-hidden">
+            <!-- Top Right Rose Bouquet -->
+            <svg class="reveal-bloom w-28 h-24 sm:w-36 sm:h-32 absolute -top-2 -right-2 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+
+            <div class="relative z-10">
+                <div class="reveal-stagger stagger-1 inline-flex items-center justify-center w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-crimsonRoyal to-roseVelvet text-goldLight mb-3 sm:mb-4 shadow-md border border-goldPrimary/50">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                </div>
+
+                <h2 class="reveal-stagger stagger-1 font-amiri text-2xl sm:text-4xl font-bold text-crimsonRoyal">
+                    مكان الحفل
+                </h2>
+
+                <div class="reveal-stagger stagger-2 mt-3 sm:mt-4 mb-5 sm:mb-6">
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-roseVelvet">
+                        قاعة نور البدايه
+                    </h3>
+                    <p class="mt-1 text-sm sm:text-lg text-charcoalInk/85 font-medium">
+                        صحم - ديل آل عبدالسلام
+                    </p>
+                </div>
+
+                <!-- Responsive Google Maps Embed -->
+                <div class="reveal-stagger stagger-3 map-wrapper border-2 border-goldPrimary/50 shadow-md">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3640.428876396186!2d56.86743978501121!3d24.156687384391095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e8b63b07e2a16a9%3A0x63a314f33cf05bb1!2z2YLYp9i52Kkg2YbZiNixINin2YTYqNiv2KfZitipINmE2YTZhdmG2KfYs9io2KfYqg!5e0!3m2!1sar!2som!4v1795632496797!5m2!1sar!2som" 
+                        width="600" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        title="موقع قاعة نور البداية">
+                    </iframe>
+                </div>
+
+                <!-- Direct Google Maps Link Button -->
+                <div class="reveal-stagger stagger-4 mt-5 sm:mt-6">
+                    <a href="https://maps.app.goo.gl/JREdk4YykhuNQnYF7" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-l from-goldPrimary to-goldLight text-crimsonRoyal font-extrabold text-sm sm:text-base shadow-md hover:brightness-105 active:scale-95 transition-all">
+                        <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                        </svg>
+                        <span>فتح الموقع عبر خرائط جوجل</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: GUIDELINES & NOTES (تنويهات) -->
+        <section class="reveal-luxury luxury-card rounded-3xl p-5 sm:p-10 relative overflow-hidden">
+            <div class="reveal-stagger stagger-1 text-center mb-6 sm:mb-8">
+                <div class="flex items-center justify-center gap-1.5 mb-2">
+                    <svg class="w-5 h-5" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                    <svg class="w-6 h-6" viewBox="0 0 100 100"><use href="#rose-red"/></svg>
+                    <svg class="w-5 h-5" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                </div>
+                <h2 class="font-amiri text-2xl sm:text-4xl font-bold text-crimsonRoyal">
+                    تنويهات هامة
+                </h2>
+                <p class="mt-1 text-xs sm:text-base text-charcoalInk/75">
+                    لضمان راحتكم وخصوصية ليلتنا السعيدة نرجو التكرم بمراعاة التالي
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 sm:gap-6">
+                <!-- Note 1: Children -->
+                <div class="reveal-stagger stagger-2 rounded-2xl bg-blushWarm/85 border border-roseVibrant/25 p-4 sm:p-5 flex sm:flex-col items-center sm:text-center gap-3.5 sm:gap-0 relative overflow-hidden">
+                    <svg class="w-12 h-12 absolute -bottom-2 -left-2 opacity-25 pointer-events-none" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-crimsonRoyal text-goldLight flex items-center justify-center shrink-0 sm:mb-3 shadow-sm">
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                        </svg>
+                    </div>
+                    <div class="text-right sm:text-center">
+                        <h3 class="font-bold text-base sm:text-lg text-crimsonRoyal">جنة الأطفال منازلهم</h3>
+                        <p class="mt-1 text-xs sm:text-sm text-charcoalInk/80 leading-relaxed">
+                            نرجو عدم اصطحاب الأطفال حرصاً على هدوء وجمال الحفل.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Note 2: Guest Limit -->
+                <div class="reveal-stagger stagger-3 rounded-2xl bg-blushWarm/85 border border-roseVibrant/25 p-4 sm:p-5 flex sm:flex-col items-center sm:text-center gap-3.5 sm:gap-0 relative overflow-hidden">
+                    <svg class="w-12 h-12 absolute -bottom-2 -left-2 opacity-25 pointer-events-none" viewBox="0 0 100 100"><use href="#rose-red"/></svg>
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-crimsonRoyal text-goldLight flex items-center justify-center shrink-0 sm:mb-3 shadow-sm">
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="text-right sm:text-center">
+                        <h3 class="font-bold text-base sm:text-lg text-crimsonRoyal">الدعوة الواحدة تشمل ثلاث أشخاص</h3>
+                        <p class="mt-1 text-xs sm:text-sm text-charcoalInk/80 leading-relaxed">
+                            تُخصص هذه الدعوة لثلاثة ضيوف كرام فقط.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Note 3: No Photography -->
+                <div class="reveal-stagger stagger-4 rounded-2xl bg-blushWarm/85 border border-roseVibrant/25 p-4 sm:p-5 flex sm:flex-col items-center sm:text-center gap-3.5 sm:gap-0 relative overflow-hidden">
+                    <svg class="w-12 h-12 absolute -bottom-2 -left-2 opacity-25 pointer-events-none" viewBox="0 0 100 100"><use href="#rose-gold"/></svg>
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-crimsonRoyal text-goldLight flex items-center justify-center shrink-0 sm:mb-3 shadow-sm">
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"></path>
+                        </svg>
+                    </div>
+                    <div class="text-right sm:text-center">
+                        <h3 class="font-bold text-base sm:text-lg text-crimsonRoyal">تنبيه حول التصوير</h3>
+                        <p class="mt-1 text-xs sm:text-sm text-charcoalInk/80 leading-relaxed">
+                            يُرجى منع التصوير للحفاظ على خصوصيتنا وطيب أوقاتنا.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: BLESSING FOR THE COUPLE (كلمة للعروسين) -->
+        <section class="reveal-luxury rounded-3xl crimson-pattern text-blushSilk border border-goldPrimary/55 p-6 sm:p-12 text-center shadow-xl relative overflow-hidden">
+            <!-- Corner Rose Bouquets -->
+            <svg class="reveal-bloom w-28 h-24 sm:w-40 sm:h-32 absolute -top-2 -right-2 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+            <svg class="reveal-bloom w-28 h-24 sm:w-40 sm:h-32 absolute -bottom-2 -left-2 -scale-x-100 -scale-y-100 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(243,213,141,0.16)_0%,transparent_65%)] pointer-events-none"></div>
+            <div class="relative z-10 max-w-2xl mx-auto">
+                <span class="reveal-stagger stagger-1 inline-block px-3.5 py-1 rounded-full bg-roseVibrant/25 border border-goldPrimary/40 text-goldLight text-xs sm:text-sm mb-3 sm:mb-4">
+                    دعاء ومباركة
+                </span>
+                <h2 class="reveal-stagger stagger-2 font-amiri text-2xl sm:text-4xl font-bold text-goldLight mb-4 sm:mb-5">
+                    كلمة للعروسين
+                </h2>
+                <p class="reveal-stagger stagger-3 font-amiri text-lg sm:text-2xl leading-relaxed sm:leading-loose text-blushSilk/95">
+                    "اللهم بارك لهما وبارك عليهما واجمع بينهما في خير، واملأ حياتهما بالفرح والسعادة والسكينة، فلكم تتأجج قلوبنا فرحاً وابتهاجاً بهذا الزواج الميمون وبداية عمركما الأجمل معاً."
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION: PARENTS' MESSAGES (رسائل الأهالي) -->
+        <section class="space-y-5 sm:space-y-6">
+            <div class="reveal-luxury text-center">
+                <div class="flex items-center justify-center gap-1.5 mb-1.5">
+                    <svg class="w-5 h-5" viewBox="0 0 100 100"><use href="#rose-blush"/></svg>
+                    <svg class="w-6 h-6" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                    <svg class="w-5 h-5" viewBox="0 0 100 100"><use href="#rose-blush"/></svg>
+                </div>
+                <h2 class="font-amiri text-2xl sm:text-4xl font-bold text-crimsonRoyal">
+                    رسائل الأهالي
+                </h2>
+                <p class="mt-1 text-xs sm:text-base text-charcoalInk/75">
+                    كلمات تفيض حباً ودعاءً من قلوب الأمهات
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+                <!-- Groom's Mother Message -->
+                <article class="reveal-right luxury-card rounded-3xl p-5 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+                    <svg class="reveal-bloom w-24 h-20 absolute -bottom-2 -left-2 -scale-x-100 -scale-y-100 pointer-events-none" viewBox="0 0 240 200">
+                        <use href="#floral-bouquet"/>
+                    </svg>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-3.5 sm:mb-4 pb-3 border-b border-roseVibrant/20">
+                            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gradient-to-br from-crimsonRoyal to-roseVelvet text-goldLight flex items-center justify-center shrink-0">
+                                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-amiri text-xl sm:text-2xl font-bold text-crimsonRoyal">
+                                كلمة أم العريس
+                            </h3>
+                        </div>
+                        <p class="font-amiri text-lg sm:text-xl text-charcoalInk leading-relaxed sm:leading-loose">
+                            "ابني الغالي وعروستنا الجميلة.. في هذا اليوم الذي تشرق فيه حكايتُكما معاً، تفيض روحي فرحاً ودعاءً لكم. اللهم بارك لهما وبارك عليهما واجمع بينهما في خير، واجعل بيتكما عامراً بالسكينة والمودّة، وأسعد قلبي برؤية أيامكما مليئة بالفرح والرضا."
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Bride's Mother Message -->
+                <article class="reveal-left luxury-card rounded-3xl p-5 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+                    <svg class="reveal-bloom w-24 h-20 absolute -bottom-2 -left-2 -scale-x-100 -scale-y-100 pointer-events-none" viewBox="0 0 240 200">
+                        <use href="#floral-bouquet"/>
+                    </svg>
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-3.5 sm:mb-4 pb-3 border-b border-roseVibrant/20">
+                            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-gradient-to-br from-crimsonRoyal to-roseVelvet text-goldLight flex items-center justify-center shrink-0">
+                                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-amiri text-xl sm:text-2xl font-bold text-crimsonRoyal">
+                                كلمة أم العروس
+                            </h3>
+                        </div>
+                        <p class="font-amiri text-lg sm:text-xl text-charcoalInk leading-relaxed sm:leading-loose">
+                            "إلى ابنّتي ونور عيني، وإلى زوجها الغالي.. اليوم تبدأن أجمل حكاية، وتطويان صفحةً لتكتبا معاً فصلاً يفيض حباً ووفاءً. دمتما لبعضكما سكناً وأماناً، وأتمنى لكما عمراً ممتداً بالخير والبركة، وأن يملأ الله حياتكما بالفرح والسعادة الدائمة. مبارك زفافكما الميمون."
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECTION: IMPORTANT INQUIRIES (للاستفسارات الهامة) -->
+        <section class="reveal-luxury luxury-card rounded-3xl p-5 sm:p-10 text-center relative overflow-hidden">
+            <svg class="reveal-bloom w-24 h-20 sm:w-32 sm:h-28 absolute -top-2 -right-2 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+            <div class="relative z-10">
+                <h2 class="reveal-stagger stagger-1 font-amiri text-2xl sm:text-4xl font-bold text-crimsonRoyal">
+                    للاستفسارات الهامة
+                </h2>
+                <p class="reveal-stagger stagger-2 mt-1.5 text-xs sm:text-base text-charcoalInk/75">
+                    يسعدنا تواصلكم واستقبال استفساراتكم على الرقم التالي
+                </p>
+
+                <div class="reveal-stagger stagger-3 mt-4 sm:mt-5 inline-block px-6 py-2.5 rounded-2xl bg-blushWarm border border-goldPrimary/50">
+                    <span dir="ltr" class="font-tajawal text-2xl sm:text-3xl font-extrabold text-crimsonRoyal tracking-wider">
+                        91334046
+                    </span>
+                </div>
+
+                <div class="reveal-stagger stagger-4 mt-5 sm:mt-6 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+                    <!-- Direct Call Button -->
+                    <a href="tel:+96891334046"
+                       class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-7 py-3 rounded-full crimson-pattern text-goldLight border border-goldPrimary/65 font-bold text-sm sm:text-base shadow-md hover:brightness-110 active:scale-95 transition-all">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                        <span>اتصال مباشر</span>
+                    </a>
+
+                    <!-- WhatsApp Button -->
+                    <a href="https://wa.me/96891334046"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-7 py-3 rounded-full bg-gradient-to-l from-roseVelvet to-roseVibrant text-white font-bold text-sm sm:text-base shadow-md hover:brightness-105 active:scale-95 transition-all">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                        </svg>
+                        <span>تواصل عبر واتساب</span>
+                    </a>
+
+                    <!-- Copy Phone Number Button -->
+                    <button type="button"
+                            id="copy-phone-btn"
+                            class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-blushWarm border border-goldPrimary/55 text-crimsonRoyal font-bold text-sm sm:text-base hover:bg-goldLight/25 active:scale-95 transition-all">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                        </svg>
+                        <span id="copy-phone-label">نسخ الرقم</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: CLOSING QUOTE & FOOTER (عبارة ختامية) -->
+        <footer class="reveal-luxury rounded-3xl crimson-pattern text-blushSilk border border-goldPrimary/55 px-5 py-10 sm:py-14 text-center shadow-2xl relative overflow-hidden">
+            <!-- Bottom Rose Garland Accent -->
+            <svg class="reveal-bloom w-32 h-24 sm:w-44 sm:h-32 absolute -bottom-3 -right-2 -scale-y-100 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+            <svg class="reveal-bloom w-32 h-24 sm:w-44 sm:h-32 absolute -bottom-3 -left-2 -scale-x-100 -scale-y-100 pointer-events-none" viewBox="0 0 240 200">
+                <use href="#floral-bouquet"/>
+            </svg>
+
+            <div class="relative z-10 max-w-xl mx-auto">
+                <!-- Rose Trio Centerpiece -->
+                <div class="reveal-stagger stagger-1 flex items-center justify-center gap-2 mb-3 sm:mb-4">
+                    <svg class="w-7 h-7" viewBox="0 0 100 100"><use href="#rose-pink"/></svg>
+                    <svg class="w-9 h-9" viewBox="0 0 100 100"><use href="#rose-red"/></svg>
+                    <svg class="w-7 h-7" viewBox="0 0 100 100"><use href="#rose-gold"/></svg>
+                </div>
+
+                <p class="reveal-stagger stagger-2 font-amiri text-xl sm:text-3xl md:text-4xl gold-text-gradient leading-relaxed py-1">
+                    "في حكايتنا، أنتِ الفرحُ والبداياتُ الخالدة."
+                </p>
+
+                <div class="reveal-stagger stagger-3 mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-goldPrimary/30 flex flex-col items-center">
+                    <span class="font-ruqaa text-2xl text-goldLight">معاذ - طيبة</span>
+                    <span class="mt-1 text-xs text-roseBlush/85">3 أبريل 2027 • قاعة نور البداية</span>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE JAVASCRIPT CONTROLLER                                     -->
+    <!-- ===================================================================== -->
+    <script>
+        /* -------------------------------------------------------------------
+         * 1. Gentle Web Audio API Chime & Harp Synthesizer (No external files)
+         * ------------------------------------------------------------------- */
+        let audioCtx = null;
+        let isMuted = false;
+
+        function playRoyalChime(stage) {
+            if (isMuted) return;
+            try {
+                if (!audioCtx) {
+                    const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                    if (!AudioContextClass) return;
+                    audioCtx = new AudioContextClass();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+
+                const chords = {
+                    1: [523.25, 659.25],             // C5, E5
+                    2: [587.33, 739.99, 880.00],     // D5, F#5, A5
+                    3: [523.25, 659.25, 783.99, 1046.50] // C5, E5, G5, C6
+                };
+
+                const notes = chords[stage] || chords[1];
+                const now = audioCtx.currentTime;
+
+                notes.forEach((freq, idx) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(freq, now + idx * 0.08);
+
+                    gain.gain.setValueAtTime(0.001, now + idx * 0.08);
+                    gain.gain.exponentialRampToValueAtTime(0.08, now + idx * 0.08 + 0.04);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.08 + 1.4);
+
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+
+                    osc.start(now + idx * 0.08);
+                    osc.stop(now + idx * 0.08 + 1.45);
+                });
+            } catch (err) {
+                // Ignore audio errors on restricted devices
+            }
+        }
+
+        const audioToggleBtn = document.getElementById('audio-toggle');
+        if (audioToggleBtn) {
+            audioToggleBtn.addEventListener('click', () => {
+                isMuted = !isMuted;
+                document.getElementById('audio-icon-on').classList.toggle('hidden', isMuted);
+                document.getElementById('audio-icon-off').classList.toggle('hidden', !isMuted);
+                if (!isMuted) playRoyalChime(1);
+            });
+        }
+
+        /* -------------------------------------------------------------------
+         * 2. Three-Tap Royal Palace Gate Logic
+         * ------------------------------------------------------------------- */
+        let tapCount = 0;
+        let isGateOpened = false;
+        const overlay = document.getElementById('gate-overlay');
+        const knocker = document.getElementById('gate-knocker');
+        const gateHint = document.getElementById('gate-hint');
+
+        function handleGateTap() {
+            if (isGateOpened) return;
+
+            tapCount += 1;
+            playRoyalChime(Math.min(tapCount, 3));
+
+            // Tactile pulse animation on the knocker
+            if (knocker) {
+                knocker.classList.remove('tap-feedback');
+                void knocker.offsetWidth;
+                knocker.classList.add('tap-feedback');
+            }
+
+            if (tapCount === 1) {
+                overlay.classList.add('gate-stage-1');
+                document.getElementById('dot-1').classList.add('bg-goldLight', 'scale-125', 'shadow-[0_0_10px_#F3D58D]');
+                gateHint.textContent = 'نقرة أولى مباركة.. انقر مرتين ليكتمل الفتح';
+            } else if (tapCount === 2) {
+                overlay.classList.add('gate-stage-2');
+                document.getElementById('dot-2').classList.add('bg-goldLight', 'scale-125', 'shadow-[0_0_10px_#F3D58D]');
+                gateHint.textContent = 'نقرة أخيرة وتُفتح أبواب الفرح...';
+            } else if (tapCount >= 3) {
+                isGateOpened = true;
+                overlay.classList.add('gate-stage-3');
+                document.getElementById('dot-3').classList.add('bg-goldLight', 'scale-125', 'shadow-[0_0_10px_#F3D58D]');
+                gateHint.textContent = 'أهلاً بكم في ليلة العمر ✨';
+
+                // Fade center crown and knocker smoothly as doors swing wide open
+                setTimeout(() => {
+                    const centerUi = document.getElementById('gate-center-ui');
+                    const crown = document.getElementById('gate-crown');
+                    if (centerUi) centerUi.classList.add('opacity-0', 'scale-90');
+                    if (crown) crown.classList.add('opacity-0');
+                }, 450);
+
+                // Unlock page scrolling and fade out overlay cleanly
+                setTimeout(() => {
+                    overlay.classList.add('opacity-0', 'pointer-events-none');
+                    document.body.classList.remove('gate-locked');
+                    document.getElementById('audio-toggle').classList.remove('hidden');
+                    document.getElementById('scroll-progress-wrap').classList.remove('opacity-0');
+                    triggerScrollReveal();
+                }, 1250);
+
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                }, 2350);
+            }
+        }
+
+        if (overlay) {
+            overlay.addEventListener('click', handleGateTap);
+            overlay.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    handleGateTap();
+                }
+            });
+        }
+
+        /* -------------------------------------------------------------------
+         * 3. Floating Rose Petals & Golden Dust Generator
+         * ------------------------------------------------------------------- */
+        function createFloatingPetals() {
+            const container = document.getElementById('floating-petals');
+            if (!container) return;
+
+            const colors = ['#E1365F', '#F27297', '#F8C6D4', '#C59B4B'];
+            const count = window.innerWidth < 640 ? 12 : 20;
+
+            for (let i = 0; i < count; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'floating-petal';
+                const size = 10 + Math.random() * 12;
+                const color = colors[i % colors.length];
+                const left = Math.random() * 100;
+                const duration = 11 + Math.random() * 10;
+                const delay = Math.random() * 12;
+
+                petal.style.left = left + 'vw';
+                petal.style.animationDuration = duration + 's';
+                petal.style.animationDelay = '-' + delay + 's';
+                petal.innerHTML = `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="${color}" opacity="0.65">
+                    <path d="M12 2C8 6 4 11 7 17C9 21 15 21 17 17C20 11 16 6 12 2Z"/>
+                </svg>`;
+                container.appendChild(petal);
+            }
+        }
+
+        /* -------------------------------------------------------------------
+         * 4. Live Countdown Timer to 3 April 2027, 9:00 PM (Oman Time UTC+4)
+         * ------------------------------------------------------------------- */
+        const weddingTargetDate = new Date('2027-04-03T21:00:00+04:00').getTime();
+
+        function updateCountdown() {
+            const now = Date.now();
+            const diff = weddingTargetDate - now;
+
+            const daysEl = document.getElementById('cd-days');
+            const hoursEl = document.getElementById('cd-hours');
+            const minsEl = document.getElementById('cd-minutes');
+            const secsEl = document.getElementById('cd-seconds');
+
+            if (!daysEl || !hoursEl || !minsEl || !secsEl) return;
+
+            if (diff <= 0) {
+                daysEl.textContent = '00';
+                hoursEl.textContent = '00';
+                minsEl.textContent = '00';
+                secsEl.textContent = '00';
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const minutes = Math.floor((diff / (1000 * 60)) % 60);
+            const seconds = Math.floor((diff / 1000) % 60);
+
+            daysEl.textContent = String(days).padStart(2, '0');
+            hoursEl.textContent = String(hours).padStart(2, '0');
+            minsEl.textContent = String(minutes).padStart(2, '0');
+            secsEl.textContent = String(seconds).padStart(2, '0');
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        /* -------------------------------------------------------------------
+         * 5. Copy Phone Number Helper (Without alert/confirm)
+         * ------------------------------------------------------------------- */
+        const copyBtn = document.getElementById('copy-phone-btn');
+        const copyLabel = document.getElementById('copy-phone-label');
+        if (copyBtn && copyLabel) {
+            copyBtn.addEventListener('click', async () => {
+                const phone = '91334046';
+                try {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        await navigator.clipboard.writeText(phone);
+                    } else {
+                        const tempInput = document.createElement('input');
+                        tempInput.value = phone;
+                        document.body.appendChild(tempInput);
+                        tempInput.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(tempInput);
+                    }
+                    copyLabel.textContent = 'تم النسخ ✓';
+                    setTimeout(() => {
+                        copyLabel.textContent = 'نسخ الرقم';
+                    }, 2200);
+                } catch (err) {
+                    copyLabel.textContent = '91334046';
+                }
+            });
+        }
+
+        /* -------------------------------------------------------------------
+         * 6. Slow Choreographed Scroll Reveal Observer & Progress Ribbon
+         * ------------------------------------------------------------------- */
+        function triggerScrollReveal() {
+            const elements = document.querySelectorAll('.reveal-luxury, .reveal-right, .reveal-left');
+            if (!('IntersectionObserver' in window)) {
+                elements.forEach((el) => el.classList.add('visible'));
+                return;
+            }
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.14,
+                rootMargin: '0px 0px -45px 0px'
+            });
+
+            elements.forEach((el) => observer.observe(el));
+        }
+
+        function updateScrollProgress() {
+            const bar = document.getElementById('scroll-progress-bar');
+            if (!bar) return;
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            if (docHeight > 0) {
+                const percent = Math.min(100, Math.max(0, (scrollTop / docHeight) * 100));
+                bar.style.width = percent + '%';
+            }
+        }
+
+        window.addEventListener('scroll', updateScrollProgress, { passive: true });
+        createFloatingPetals();
+    </script>
+</body>
+</html>
